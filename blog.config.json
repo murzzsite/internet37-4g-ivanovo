@@ -1,0 +1,39 @@
+{
+  "siteName": "internet37",
+  "siteUrl": "https://murzzsite.github.io/internet37-4g-ivanovo",
+  "lang": "ru",
+  "repo": "murzzsite/internet37-4g-ivanovo",
+  "ref": "K5BDDRYJUL",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "Статьи о 4G-интернете для частного дома в Ивановской области",
+  "homeTitle": "Полезные статьи",
+  "author": {
+    "name": "internet37",
+    "jobTitle": "",
+    "type": "Organization"
+  },
+  "ctaTitle": "Нужен интернет в частном доме?",
+  "ctaText": "Напишите, где объект и что нужно: установка, ремонт или диагностика. Свяжемся и договоримся о выезде.",
+  "ctaButton": "Оставить заявку",
+  "ctaUrl": "/#form",
+  "disclaimer": "",
+  "telegramNotify": true,
+  "cadenceDays": 7,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/privacy.html"
+  ],
+  "indexNowKey": "e1023efc7da5026af55916dd6d6c0839",
+  "previewSecret": "956711255f451929",
+  "theme": {
+    "accent": "var(--mk-accent)",
+    "bg": "var(--bg)",
+    "surface": "var(--mk-surface)",
+    "ink": "var(--ink)",
+    "soft": "var(--muted)",
+    "line": "var(--line)",
+    "accent-soft": "color-mix(in srgb, var(--mk-accent) 10%, #ffffff)"
+  }
+}
