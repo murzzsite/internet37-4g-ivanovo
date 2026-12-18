@@ -1,32 +1,25 @@
 {
   "site": "https://murzzsite.github.io/internet37-4g-ivanovo",
-  "updated": "2026-12-17",
-  "awaiting": [
-    {
-      "slug": "internet-v-chastnyy-dom-bez-kabelya",
-      "path": "articles/internet-v-chastnyy-dom-bez-kabelya.md",
-      "title": "Интернет в частный дом без кабеля: 4G с антенной или телефон",
-      "description": "Кабель не проводят, а раздача с телефона не тянет на весь дом. Разбираем, как работает 4G-интернет с антенной и что выяснить до покупки оборудования.",
-      "reading_time": "5 мин чтения",
-      "preview_url": "https://murzzsite.github.io/internet37-4g-ivanovo/blog/preview/b7c2ce35b84a/internet-v-chastnyy-dom-bez-kabelya/"
-    },
+  "updated": "2026-12-18",
+  "awaiting": [],
+  "scheduled": [
     {
       "slug": "kak-podbirayut-antennu-modem-i-router",
-      "path": "articles/kak-podbirayut-antennu-modem-i-router.md",
       "title": "Комплект 4G для дома: как подбирают антенну, модем, роутер и SIM",
-      "description": "Что учитывают при подборе комплекта 4G для частного дома: диапазон и усиление антенны, категорию модема, роутер, SIM-карту и тариф по трафику.",
-      "reading_time": "5 мин чтения",
-      "preview_url": "https://murzzsite.github.io/internet37-4g-ivanovo/blog/preview/866028d86271/kak-podbirayut-antennu-modem-i-router/"
+      "date": "2026-12-25"
     },
     {
       "slug": "pochemu-propal-4g-internet-posle-montazha",
-      "path": "articles/pochemu-propal-4g-internet-posle-montazha.md",
       "title": "Почему пропадает 4G-интернет после установки и что делать",
-      "description": "Почему мобильный интернет в доме перестаёт работать после установки, что проверить самостоятельно и когда нужен выезд мастера. Ивановская область.",
-      "reading_time": "4 мин чтения",
-      "preview_url": "https://murzzsite.github.io/internet37-4g-ivanovo/blog/preview/d2021f097d89/pochemu-propal-4g-internet-posle-montazha/"
+      "date": "2027-01-01"
     }
   ],
-  "scheduled": [],
-  "published": []
+  "published": [
+    {
+      "slug": "internet-v-chastnyy-dom-bez-kabelya",
+      "title": "Интернет в частный дом без кабеля: 4G с антенной или телефон",
+      "url": "https://murzzsite.github.io/internet37-4g-ivanovo/blog/internet-v-chastnyy-dom-bez-kabelya/",
+      "date": "2026-12-18"
+    }
+  ]
 }
