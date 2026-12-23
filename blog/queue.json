@@ -1,7 +1,72 @@
 {
   "site": "https://murzzsite.github.io/internet37-4g-ivanovo",
-  "updated": "2026-12-22",
-  "awaiting": [],
+  "updated": "2026-12-23",
+  "awaiting": [
+    {
+      "slug": "ny2027-01",
+      "path": "articles/ny2027-01.md",
+      "title": "Что уточнить до подключения 4G в доме",
+      "description": "Сообщите населённый пункт, текущего оператора, проблемы со связью и наличие роутера или антенны.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://murzzsite.github.io/internet37-4g-ivanovo/blog/preview/9b4fd03d342b/ny2027-01/"
+    },
+    {
+      "slug": "ny2027-02",
+      "path": "articles/ny2027-02.md",
+      "title": "Когда нужна диагностика связи",
+      "description": "Если условия подключения неясны, диагностика помогает выбрать дальнейший вариант исходя из объекта.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://murzzsite.github.io/internet37-4g-ivanovo/blog/preview/7b8e0663ac11/ny2027-02/"
+    },
+    {
+      "slug": "ny2027-03",
+      "path": "articles/ny2027-03.md",
+      "title": "Если у вас уже есть роутер и антенна",
+      "description": "Перед выездом сообщите модели оборудования и особенности монтажа; стоимость своего монтажа 3 600 ₽.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://murzzsite.github.io/internet37-4g-ivanovo/blog/preview/aec61ab778e8/ny2027-03/"
+    },
+    {
+      "slug": "ny2027-04",
+      "path": "articles/ny2027-04.md",
+      "title": "Комплект оборудования для дома",
+      "description": "Итог зависит от условий и требуемого оборудования; по сайту предусмотрен диапазон 9–27 тысяч рублей.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://murzzsite.github.io/internet37-4g-ivanovo/blog/preview/f86c9412f821/ny2027-04/"
+    },
+    {
+      "slug": "ny2027-05",
+      "path": "articles/ny2027-05.md",
+      "title": "Как подготовиться к визиту установщика",
+      "description": "Уточните адрес, доступ к месту предполагаемого монтажа и наличие электричества.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://murzzsite.github.io/internet37-4g-ivanovo/blog/preview/521954fabdfb/ny2027-05/"
+    },
+    {
+      "slug": "ny2027-06",
+      "path": "articles/ny2027-06.md",
+      "title": "Что делать, если интернет стал нестабильным",
+      "description": "Зафиксируйте время и симптомы, сообщите о текущем оборудовании и обратитесь в техподдержку.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://murzzsite.github.io/internet37-4g-ivanovo/blog/preview/c5c5733ca3d1/ny2027-06/"
+    },
+    {
+      "slug": "ny2027-07",
+      "path": "articles/ny2027-07.md",
+      "title": "Связь в доме и на даче зимой",
+      "description": "Уточните условия на объекте и зачем нужна связь; подбор выполняется с учётом конкретной ситуации.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://murzzsite.github.io/internet37-4g-ivanovo/blog/preview/792cd61af288/ny2027-07/"
+    },
+    {
+      "slug": "ny2027-08",
+      "path": "articles/ny2027-08.md",
+      "title": "Как сравнить предложения по установке",
+      "description": "Сопоставьте состав комплекта, монтаж, диагностику и дальнейшую поддержку, уточняя условия заранее.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://murzzsite.github.io/internet37-4g-ivanovo/blog/preview/8f025c2cdc35/ny2027-08/"
+    }
+  ],
   "scheduled": [
     {
       "slug": "kak-podbirayut-antennu-modem-i-router",
