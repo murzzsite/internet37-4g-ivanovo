@@ -1,6 +1,6 @@
 {
   "site": "https://murzzsite.github.io/internet37-4g-ivanovo",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "awaiting": [
     {
       "slug": "ny2027-01",
@@ -69,17 +69,18 @@
   ],
   "scheduled": [
     {
-      "slug": "kak-podbirayut-antennu-modem-i-router",
-      "title": "Комплект 4G для дома: как подбирают антенну, модем, роутер и SIM",
-      "date": "2026-12-25"
-    },
-    {
       "slug": "pochemu-propal-4g-internet-posle-montazha",
       "title": "Почему пропадает 4G-интернет после установки и что делать",
       "date": "2027-01-01"
     }
   ],
   "published": [
+    {
+      "slug": "kak-podbirayut-antennu-modem-i-router",
+      "title": "Комплект 4G для дома: как подбирают антенну, модем, роутер и SIM",
+      "url": "https://murzzsite.github.io/internet37-4g-ivanovo/blog/kak-podbirayut-antennu-modem-i-router/",
+      "date": "2026-12-25"
+    },
     {
       "slug": "internet-v-chastnyy-dom-bez-kabelya",
       "title": "Интернет в частный дом без кабеля: 4G с антенной или телефон",
