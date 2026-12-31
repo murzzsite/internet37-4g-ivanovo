@@ -45,6 +45,14 @@
 <script src="motion.js" defer></script>
 <script src="script.js?v=8e1a913063" defer></script>
 <link rel="alternate" type="application/rss+xml" title="Блог" href="feed.xml">
+<style id="topic-style">
+#leadForm .from-article[hidden] {display:none}
+#leadForm .from-article {grid-column:1/-1;min-width:0;background:#eef3ff;padding:15px 17px;border-radius:10px;text-align:left;color:var(--ink);font:inherit}
+#leadForm .from-article strong {font-weight:650;font-size:16px;line-height:1.35}
+#leadForm .from-article p {margin:5px 0 2px;max-width:49ch;font-size:16px;line-height:1.45;color:inherit}
+#leadForm .from-article button {font:inherit;font-weight:600;line-height:1.3;font-size:15px;color:#1148b6;background:none;cursor:pointer;min-height:44px;text-align:left;text-decoration:underline;text-underline-offset:4px;padding:6px 0;border:none;white-space:normal}
+#leadForm .from-article button:focus-visible {outline:2px solid currentColor;outline-offset:3px}
+</style>
 </head>
 <body>
 
@@ -403,7 +411,8 @@
           <option>Пока не знаю, нужна консультация</option>
         </select>
       </label>
-      <label class="fm__wide">Комментарий<textarea name="comment" rows="3" placeholder="Тип объекта, что сейчас с интернетом"></textarea></label>
+      <div class="from-article" hidden data-topic-hint><strong>Так описать вашу задачу?</strong><p></p><button type="button">Добавить в комментарий</button></div>
+    <label class="fm__wide">Комментарий<textarea name="comment" rows="3" placeholder="Тип объекта, что сейчас с интернетом"></textarea></label>
       <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
       <label class="fm__check fm__wide"><input type="checkbox" name="consent"> <span>Даю согласие на обработку персональных данных по <a href="privacy.html">политике конфиденциальности</a></span></label>
       <button class="btn fm__wide" type="submit" data-magnetic>Отправить заявку</button>
@@ -449,5 +458,55 @@
 
 
 <!-- Yandex.Metrika counter --><script src="analytics-consent.js" defer data-hit></script><!-- /Yandex.Metrika counter -->
+<script id="article-topic">
+(() => {
+  function prepareTopic() {
+    const key = new URLSearchParams(location.search).getAll('topic');
+    if (location.hash !== '#form' || key.length !== 1) return;
+    const topics = {
+      "house": [
+            "Пока не знаю, нужна консультация",
+            "Хочу подключить интернет в частном доме. Нужна консультация."
+      ],
+      "kit": [
+            "Пока не знаю, нужна консультация",
+            "Нужна помощь с подбором антенны, модема и роутера для дома."
+      ],
+      "support": [
+            "Ремонт или техподдержка",
+            "После установки оборудования пропадает 4G-интернет."
+      ]
+};
+    if (!Object.prototype.hasOwnProperty.call(topics, key[0])) return;
+    const [service, phrase] = topics[key[0]];
+    const form = document.getElementById('leadForm');
+    const box = form?.querySelector('[data-topic-hint]');
+    const choice = form?.elements.namedItem('service');
+    const comment = form?.elements.namedItem('comment');
+    if (!box || !choice || !comment || choice.selectedIndex !== 0 || comment.value.trim()) return;
+    if (!Array.from(choice.options).some(option => option.value === service)) return;
+    choice.value = service;
+    choice.dispatchEvent(new Event('change', {bubbles:true}));
+    box.querySelector('p').textContent = phrase;
+    let active = true;
+    const refresh = () => { box.hidden = !active || service !== choice.value || comment.value.includes(phrase); };
+    box.querySelector('button').addEventListener('click', () => {
+      if (choice.value !== service || comment.value.includes(phrase)) return;
+      const prefix = comment.value && !comment.value.endsWith('\n') ? '\n' : '';
+      comment.value += prefix + phrase;
+      comment.dispatchEvent(new Event('input',{bubbles:true}));
+      comment.focus();
+      comment.setSelectionRange(comment.value.length, comment.value.length);
+    });
+    choice.addEventListener('change', refresh);
+    comment.addEventListener('input', refresh);
+    document.addEventListener('click', () => queueMicrotask(refresh));
+    form.addEventListener('reset', () => { active = false; box.hidden = true; });
+    refresh();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', prepareTopic, {once:true});
+  else prepareTopic();
+})();
+</script>
 </body>
 </html>

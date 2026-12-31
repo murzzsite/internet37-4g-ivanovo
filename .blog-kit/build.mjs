@@ -228,7 +228,16 @@ function prepare(a) {
 }
 published.forEach(prepare);
 
+const formTopics = {
+  "internet-v-chastnyy-dom-bez-kabelya": "house",
+  "kak-podbirayut-antennu-modem-i-router": "kit",
+  "pochemu-propal-4g-internet-posle-montazha": "support"
+};
 function renderArticle(a, { preview = false } = {}) {
+  const hint = Object.prototype.hasOwnProperty.call(formTopics, a.slug) && !preview ? formTopics[a.slug] : '';
+  const inquiryUrl = hint && ctaUrl === BASE + '/#form'
+    ? BASE + '/?topic=' + encodeURIComponent(hint) + '#form'
+    : ctaUrl;
   const { html, toc } = prepare(a);
   const rt = a.fm.reading_time;
   const url = `${SITE}/blog/${a.slug}/`;
@@ -257,7 +266,7 @@ function renderArticle(a, { preview = false } = {}) {
   <div class="b-content">${html}</div>
   ${faq.length ? `<section class="b-faq"><h2>Частые вопросы</h2>${faq.map(f => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</section>` : ''}
   ${disclaimer ? `<p class="b-disclaimer">${esc(disclaimer)}</p>` : ''}
-  <aside class="b-cta"><h2>${esc(CFG.ctaTitle || 'Остались вопросы?')}</h2><p>${esc(CFG.ctaText || 'Оставьте заявку — разберём вашу ситуацию и подскажем следующий шаг.')}</p><a class="btn btn--primary b-cta__btn" href="${ctaUrl}">${esc(CFG.ctaButton || 'Оставить заявку')}</a></aside>
+  <aside class="b-cta"><h2>${esc(CFG.ctaTitle || 'Остались вопросы?')}</h2><p>${esc(CFG.ctaText || 'Оставьте заявку — разберём вашу ситуацию и подскажем следующий шаг.')}</p><a class="btn btn--primary b-cta__btn" href="${inquiryUrl}">${esc(CFG.ctaButton || 'Оставить заявку')}</a></aside>
 </article>
 ${related.length && !preview ? `<section class="b-related"><h2>Читайте также</h2><div class="b-grid">${related.map(x => cardHtml(x)).join('')}</div></section>` : ''}`;
   return page({ title: a.fm.title || h1, description: a.fm.description || '', canonical: url, robots: preview ? 'noindex, nofollow' : '', ogImage: img, ogType: 'article', body, jsonld: preview ? [] : jsonld, bodyClass: 'b-page' });
