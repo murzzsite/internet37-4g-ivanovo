@@ -27,11 +27,52 @@ details{margin:8px 0}summary{cursor:pointer;font-weight:600}.cover{display:none}
 footer{margin-top:50px;border-top:1px solid var(--line);padding-top:14px;color:var(--mut);font-size:14px}
 @media(max-width:560px){.grid{grid-template-columns:repeat(2,1fr)}.grid.one{grid-template-columns:1fr}.grid.small{grid-template-columns:repeat(3,1fr)}.post{grid-template-columns:1fr}}
 @media print{nav,.msg button,video,.vids,.noprint,.btn{display:none}body{max-width:none;padding:0;font-size:12.5px}.cover{display:block;break-after:page}.cover img{width:100%;height:268mm;object-fit:cover;display:block}h2{break-before:page;margin-top:0}h3{break-after:avoid}.msg,.post,img,tr,.card{break-inside:avoid}.post{grid-template-columns:36% 1fr}.grid{grid-template-columns:repeat(3,1fr)}.grid.one{grid-template-columns:1fr}.sheet{max-width:360px}}
+</style><style>#journal{margin:28px 0;padding:18px 0 0;border-top:3px solid var(--journal-tone);font:inherit;color:#192631;overflow-wrap:anywhere;scroll-margin-top:74px}
+#journal *{box-sizing:border-box}
+#journal h2{color:#192631;font-size:clamp(22px,4vw,27px);line-height:1.2;padding:0;border:0;margin:0 0 10px}
+#journal .jc-row{display:flex;align-items:baseline;gap:6px 16px;flex-wrap:wrap;justify-content:space-between}
+#journal .jc-row>a{font-weight:600;font-size:15px;line-height:1.4;display:inline}
+#journal .jc-tip{font-size:16px;line-height:1.5;color:#354657;margin:8px 0 16px}
+#journal a{color:var(--journal-tone);text-decoration:underline;text-underline-offset:3px;white-space:normal;line-height:1.42;background:none;display:inline;padding:0;overflow-wrap:anywhere}
+#journal details{margin:8px 0;padding:0;background:#fff;border:1px solid #d5dfe6;border-radius:10px}
+#journal summary{display:list-item;padding:14px;cursor:pointer;font-size:17px;font-weight:650;line-height:1.4;color:#172734}
+#journal summary::marker{color:var(--journal-tone)}
+#journal ol{list-style:none;padding:0 14px;margin:0}
+#journal li{padding:14px 0;margin:0;display:grid;grid-template-columns:minmax(0,1fr) max-content;gap:8px 12px;border:0;border-top:1px solid #e0e6ea;line-height:1.46;align-items:center;color:#283848;font-size:16px;background:none;border-radius:0;box-shadow:none}
+#journal li:before{display:none}
+#journal time{font-weight:500;display:block;font-size:14px;color:#526373;margin:0 0 6px}
+#journal .jc-name{min-width:0;flex:1}
+#journal .jc-button{font:inherit;font-weight:600;font-size:14px;line-height:1.2;position:static;display:inline-block;background:var(--journal-tone);border:0;border-radius:8px;padding:10px 13px;margin:0;color:white;min-height:44px;max-width:100%;width:auto;cursor:pointer;white-space:normal}
+#journal .jc-button:focus-visible,#journal summary:focus-visible,#journal a:focus-visible{outline:2px solid #175995;outline-offset:3px}
+#journal input{width:100%;min-height:44px;grid-column:1/-1;font:inherit;border:1px solid #728494;padding:6px}
+#journal .jc-caption{padding:0 14px 10px;font-size:15px;color:#495967;margin:0}
+#journal .jc-status{font-size:14px;line-height:1.5;color:#4a5861;margin:8px 2px}
+#journal .jc-status:empty{display:none}
+@media(max-width:575px){#journal li{grid-template-columns:minmax(0,1fr)}#journal .jc-button{justify-self:start}}
+@media print{#journal .jc-button{display:none}}#journal{min-width:0;max-width:100%;background:#fff;color:#192631;padding:clamp(12px,3vw,22px);border-radius:8px}#journal .jc-name{min-width:0;overflow-wrap:anywhere}#journal li{max-width:100%}#journal details{margin-bottom:10px}#journal .jc-name a{line-height:1.55}#journal summary{line-height:1.4}#journal input{width:100%;min-width:0}#journal .jc-status:empty{display:none}</style><style>
+#ready-notes{margin:18px 0 24px;min-width:0;scroll-margin-top:82px}
+#ready-notes h3{margin:0 0 7px;font:inherit;font-weight:700;font-size:clamp(18px,3vw,22px);color:#182734;line-height:1.28}
+#ready-notes .qintro{font-size:15px;line-height:1.5;margin:6px 0 14px;color:#42505b}
+#ready-notes .quickcase{background:white;border:1px solid #ccd6da;border-radius:10px;overflow:visible;margin:9px 0;padding:0}
+#ready-notes .quickcase[open]{border-color:var(--journal-tone)}
+#ready-notes .quickcase summary{font-weight:600;list-style:revert;display:list-item;padding:13px 15px;cursor:pointer;min-height:48px;color:var(--journal-tone);font-size:16px;line-height:1.4;overflow-wrap:anywhere;white-space:normal}
+#ready-notes .qcontent{padding:0 15px 15px;min-width:0}
+#ready-notes .qtext,#ready-notes .qarticle{font-size:16px;max-width:67ch;line-height:1.55;display:block;margin:0 0 10px;white-space:normal;overflow-wrap:anywhere}
+#ready-notes .qtext{color:#1b2c37}
+#ready-notes .quickline{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px}
+#ready-notes .qcopy{appearance:none;position:static;font:inherit;font-weight:600;line-height:1.35;font-size:15px;white-space:normal;min-height:44px;background:var(--journal-tone);color:#fff;border:0;border-radius:8px;cursor:pointer;max-width:100%;padding:11px 15px}
+#ready-notes [hidden]{display:none!important}
+#ready-notes .qstate{font-size:14px;color:#22583e}
+#ready-notes textarea{font:inherit;width:100%;max-width:100%;padding:9px;border:1px solid #5b778c;min-height:155px;font-size:16px;line-height:1.45;margin:10px 0 0;border-radius:6px;color:#102334;background:white}
+#ready-notes :focus-visible{outline:3px solid #b55607;outline-offset:3px}
+@media(max-width:500px){#ready-notes .qcopy{width:100%}#ready-notes .qcontent{padding:0 12px 12px}}
+@media print{#ready-notes .quickline{display:none}}
 </style></head><body><img class="logo" src="logo.png" alt="internet37">
 <h1 data-cap="Это ваша страница: здесь всё по пакету. Покажу за минуту.">Михаил, ваши материалы</h1><div style="display:block;box-sizing:border-box;position:relative;max-width:100%;margin:18px auto;padding:16px 18px;font:16px/1.5 system-ui,sans-serif;text-align:left;background:#f3f6f5;color:#142d32;border-inline-start:4px solid #2456a3"><a href="start31/" style="display:inline;color:#124c57;background:none;text-decoration:underline;text-underline-offset:3px;font-weight:700;white-space:normal">План публикаций на четыре недели ↗</a><div style="font-size:15px;margin-top:4px;color:#34484d">12 карточек и подписей, объявления для Директа и ВК, расчёт бюджета</div><div style="display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:8px"><a style="color:#124c57;background:none;text-decoration:underline;display:inline;font-size:16px" href="../raspakovka.html">Распаковка</a><a style="color:#124c57;background:none;text-decoration:underline;display:inline;font-size:16px" href="../recommendations.html">Рекомендации</a><a style="color:#124c57;background:none;text-decoration:underline;display:inline;font-size:16px" href="../novyy-god/presentation.html">Презентация</a></div><div style="margin-top:9px"><a style="color:#124c57;background:none;text-decoration:underline;display:inline;font-size:16px" href="../voprosy.html">20 вопросов и ответов</a></div></div><p style="font:600 16px/1.6 system-ui,sans-serif;overflow-wrap:anywhere;margin:14px 0"><a href="max-2027.html">Подборка каналов MAX и тексты</a> · <a href="max-2027.pdf">Скачать PDF</a> · <a href="../podgotovka.html">Памятка для клиентов</a></p>
 <p><a href="zayavki.html">Ссылки, тексты и QR для сбора заявок</a></p><div class="cards"><a class="card" href="plan-7-days.html"><b>План действий на 7 дней</b><span>Готовые сообщения, ежедневные задачи и отметки выполнения.</span><i>Открыть</i></a></div><p>Михаил, здесь всё по пакету «Старт»: тексты для карт, пост для сообщества, план на первую неделю, ответы на отзывы и на заявки. Всё сразу делать не нужно, начните с трёх пунктов ниже.</p>
 <nav><a href="#karty">Карты и сайт</a><a href="#soc">Соцсети</a><a href="#prod">Продажи</a><a href="#dalshe">Что дальше</a></nav>
 <div class="first" data-cap="Сначала сделайте вот это, остальное потом."><h3>С чего начать</h3><ol><li>Откройте сайт с телефона и отправьте пробную заявку. Проверьте, что она до вас дошла.</li><li>Если у вас есть страница или сообщество, закрепите там пост из раздела «Ваша страница и ответы на заявки».</li><li>Заведите карточку в Яндекс Картах по текстам ниже и пришлите нам ссылку на неё: по ней сделаем готовый QR на отзывы.</li></ol></div>
+<section id="journal" style="--journal-tone:#1450a7" aria-label="Статьи блога"><div class="jc-row"><h2>Статьи</h2><a href="../blog/" target="_blank" rel="noopener">Открыть блог ↗</a></div><p class="jc-tip">Если связь уже подключена и пропадает, начните со статьи о перебоях. Перед установкой пригодятся материалы о выборе комплекта и подключении дома без кабеля.</p><div id="ready-notes"><h3>Ответы для переписки</h3><p class="qintro">Выберите вопрос и откройте ответ. Кнопка скопирует сообщение вместе со ссылкой на статью. Перед отправкой уточните текст под ситуацию собеседника.</p><details class="quickcase"><summary>Wi-Fi есть, а страницы не открываются</summary><div class="qcontent"><p class="qtext">Подскажите, интернет пропадает сразу на всех устройствах или только на одном? Вспомните, пожалуйста, когда это было в последний раз и вернулась ли связь сама. Если заметили, что чаще это бывает вечером, тоже напишите. Здесь разобраны похожие ситуации.</p><a class="qarticle" href="https://internet-37.ru/blog/pochemu-propal-4g-internet-posle-montazha/" target="_blank" rel="noopener">Почему пропадает 4G-интернет после установки и что делать ↗</a><div class="quickline"><button hidden type="button" class="qcopy">Скопировать ответ со ссылкой</button><span class="qstate" role="status"></span></div></div></details><details class="quickcase"><summary>Что из оборудования нужно покупать?</summary><div class="qcontent"><p class="qtext">У вас уже есть роутер, модем или антенна? Напишите, пожалуйста, населённый пункт и модели оборудования, если они известны. Вот как подбирают комплект для дома и какую задачу решает каждый прибор.</p><a class="qarticle" href="https://internet-37.ru/blog/kak-podbirayut-antennu-modem-i-router/" target="_blank" rel="noopener">Комплект 4G для дома: как подбирают антенну, модем, роутер и SIM ↗</a><div class="quickline"><button hidden type="button" class="qcopy">Скопировать ответ со ссылкой</button><span class="qstate" role="status"></span></div></div></details><details class="quickcase"><summary>В посёлке нет кабеля. Можно подключить дом?</summary><div class="qcontent"><p class="qtext">Напишите, пожалуйста, название посёлка и для чего чаще всего нужен интернет — для работы, видеосвязи, телевизора или камер. Если уже пробовали пользоваться мобильным интернетом в доме, расскажите, как он работает. Вот какие варианты подключения можно рассмотреть.</p><a class="qarticle" href="https://internet-37.ru/blog/internet-v-chastnyy-dom-bez-kabelya/" target="_blank" rel="noopener">Интернет в частный дом без кабеля: 4G с антенной или телефон ↗</a><div class="quickline"><button hidden type="button" class="qcopy">Скопировать ответ со ссылкой</button><span class="qstate" role="status"></span></div></div></details></div><div data-papers><details open><summary>Опубликовано · 3</summary><ol><li><div class="jc-name"><a href="https://internet-37.ru/blog/pochemu-propal-4g-internet-posle-montazha/" target="_blank" rel="noopener">Почему пропадает 4G-интернет после установки и что делать</a></div></li><li><div class="jc-name"><a href="https://internet-37.ru/blog/kak-podbirayut-antennu-modem-i-router/" target="_blank" rel="noopener">Комплект 4G для дома: как подбирают антенну, модем, роутер и SIM</a></div></li><li><div class="jc-name"><a href="https://internet-37.ru/blog/internet-v-chastnyy-dom-bez-kabelya/" target="_blank" rel="noopener">Интернет в частный дом без кабеля: 4G с антенной или телефон</a></div></li></ol></details></div><div class="jc-status" role="status"></div></section>
 <h2 id="karty" data-cap="Тексты для карточек, плакат с QR, ответы на отзывы и план на первую неделю.">Карты, отзывы и сайт</h2>
 <div class="cards"><a class="card" href="https://murzzsite.github.io/internet37-4g-ivanovo/" target="_blank"><b>Ваш сайт</b><span>Заголовок, описание, разметка услуг и цен для поиска.</span><i>Открыть</i></a><a class="card" href="https://murzzsite.github.io/internet37-4g-ivanovo/privacy.html" target="_blank"><b>Политика конфиденциальности</b><span>Галочка согласия в форме и уведомление о cookie.</span><i>Открыть</i></a></div>
 <h3>Тексты для карточек на картах</h3><p class="mut">Вы выезжаете к клиентам, поэтому в карточке отметьте выезд или зону обслуживания «Ивановская область». Личный адрес не указывайте. Название и рубрики площадка может попросить поправить: выбирайте самую близкую из её списка.</p><div class="msg"><b class="lb">Название</b><span class="body">internet37</span></div><div class="msg"><b class="lb">Рубрика (выберите ближайшую)</b><span class="body">Интернет-провайдер<br>Монтаж антенн и усиление сотовой связи<br>Ремонт и настройка сетевого оборудования</span></div><div class="msg"><b class="lb">Яндекс Карты: описание</b><span class="body">Устанавливаем и ремонтируем 4G-интернет в Ивановской области: частные дома, двух- и трёхэтажные дома, производства, склады, магазины, офисы, гаражи и другие объекты без кабельного интернета.<br><br>Приезжаем со всем оборудованием: ноутбук, модемы, роутеры, разные антенны, SIM-карты всех операторов, кронштейны и кабели. Подбор, монтаж и настройка за один выезд.<br><br>Диагностика для новых клиентов 900 ₽. Монтаж вашего роутера с антенной 3 600 ₽, оборудование в цену не входит. Наше оборудование с установкой от 9 000 до 27 000 ₽.<br><br>После монтажа остаёмся на связи: техподдержка и выезды на ремонт.</span></div><div class="msg"><b class="lb">2ГИС: описание</b><span class="body">4G-интернет для частного дома, склада, магазина, офиса или гаража в Ивановской области, где нет кабеля.<br><br>Подбираем антенну, модем, роутер, SIM-карту и тариф под объект и количество устройств. Монтируем и настраиваем за один выезд.<br><br>Ремонтируем и поддерживаем после установки. Диагностика для новых клиентов 900 ₽.</span></div><div class="msg"><b class="lb">Google: описание (до 750 знаков)</b><span class="body">Установка и ремонт 4G-интернета в Ивановской области для частных и малоэтажных домов, производств, складов, магазинов, офисов и гаражей без кабельного интернета. Приезжаем со всем оборудованием, подбираем антенну, роутер, SIM-карту и тариф, монтируем и настраиваем за один выезд. Диагностика для новых клиентов 900 ₽, монтаж вашего оборудования с антенной 3 600 ₽, наше оборудование с установкой от 9 000 до 27 000 ₽. После монтажа оказываем техподдержку и выезжаем на ремонт.</span></div><div class="msg"><b class="lb">Услуги и цены</b><span class="body">Диагностика (для новых клиентов): 900 ₽<br>Монтаж вашего роутера с антенной, без оборудования: 3 600 ₽<br>Наше оборудование с установкой: от 9 000 до 27 000 ₽<br>Ремонт и техподдержка</span></div><div class="msg"><b class="lb">Где работаете</b><span class="body">Ивановская область</span></div><div class="msg"><b class="lb">Сайт</b><span class="body">https://murzzsite.github.io/internet37-4g-ivanovo/</span></div>
@@ -57,4 +98,85 @@ footer{margin-top:50px;border-top:1px solid var(--line);padding-top:14px;color:v
 <h2 id="dalshe" data-cap="Что будет дальше и что нужно от вас. Вопросы пишите в наш чат.">Что дальше</h2>
 <h3>Что нужно от вас</h3><ul><li>Ссылка на вашу карточку на картах, где можно оставить отзыв. Пока её нет, плакат с QR только черновой.</li><li>Ссылка на вашу страницу или сообщество. Разбор соцсети сделаем по ней: сейчас ссылки у нас нет, поэтому тексты подготовлены по сайту.</li><li>Телефон для карточек на картах. На сайте его сейчас нет.</li><li>Фамилия, имя, отчество, статус (самозанятый или ИП) и почта или телефон для политики конфиденциальности.</li><li>Когда купите адрес сайта (домен), напишите нам.</li></ul>
 <h3>Что ещё впереди</h3><ul><li>Перенос сайта на ваш домен, когда он будет куплен. Ссылки на сайт в этих текстах после переноса заменим.</li><li>После переноса подключим Яндекс Вебмастер, Google Search Console и Метрику. Из поиска люди обычно приходят не раньше чем через 2-4 месяца, обещать их число нельзя.</li></ul><footer>internet37</footer><script>document.querySelectorAll('.msg').forEach(m=>{const b=document.createElement('button');b.type='button';b.textContent='Скопировать';b.onclick=async()=>{const t=m.querySelector('.body').innerText;try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}b.textContent='Скопировано';setTimeout(()=>b.textContent='Скопировать',1500)};m.appendChild(b)})</script>
-<script>(function(){var g=i=>document.getElementById(i);if(!g('cb'))return;function f(){var b=+g('cb').value,c=+g('cc').value,v=+g('cv').value,k=c>0?b/c:0,z=k*v/100;g('o1').textContent=Math.round(k);g('o2').textContent=z?(z<1?'меньше одной':Math.round(z)):0;g('o3').textContent=z?Math.round(b/z).toLocaleString('ru-RU')+' ₽':'нет данных'}['cb','cc','cv'].forEach(i=>g(i).oninput=f);f()})()</script></body></html>
+<script>(function(){var g=i=>document.getElementById(i);if(!g('cb'))return;function f(){var b=+g('cb').value,c=+g('cc').value,v=+g('cv').value,k=c>0?b/c:0,z=k*v/100;g('o1').textContent=Math.round(k);g('o2').textContent=z?(z<1?'меньше одной':Math.round(z)):0;g('o3').textContent=z?Math.round(b/z).toLocaleString('ru-RU')+' ₽':'нет данных'}['cb','cc','cv'].forEach(i=>g(i).oninput=f);f()})()</script><script>(()=>{
+ const sec=document.querySelector('#journal'),list=sec.querySelector('[data-papers]'),notice=sec.querySelector('.jc-status');
+ const blog=new URL('../blog/',document.baseURI);const allowed=new Set(Array.from(sec.querySelectorAll('a[href*="/blog/preview/"]'),a=>a.href));
+ function safe(raw,preview=false){
+  if(typeof raw!=='string')return '';
+  try{const a=new URL(raw,document.baseURI);
+   if(a.origin!==blog.origin||!a.href.startsWith(blog.href)||a.hash||a.search)return '';
+   const path=a.pathname.slice(blog.pathname.length);
+   if(preview)return /^preview\/[\w-]+\/[\w-]+\/$/.test(path)?a.href:'';
+   return /^[\w-]+\/$/.test(path)&&path!=='preview/'?a.href:'';
+  }catch{return ''}
+ }
+ function make(tag,s,c){const el=document.createElement(tag);if(s)el.textContent=s;if(c)el.className=c;return el}
+ function row(a,allowCopy){
+   const item=make('li'),text=make('div',null,'jc-name');
+   const link=make('a',a.title);link.href=a.url;link.target='_blank';link.rel='noopener';text.append(link);item.append(text);
+   if(allowCopy){
+    const btn=make('button','Скопировать ссылку','jc-button');btn.type='button';btn.setAttribute('aria-label','Скопировать ссылку. '+a.title);
+    btn.onclick=async()=>{
+      item.querySelector('input')?.remove();
+      try{await navigator.clipboard.writeText(a.url);btn.textContent='Скопировано';setTimeout(()=>btn.textContent='Скопировать ссылку',1800);}
+      catch{const box=make('input');box.value=a.url;box.readOnly=true;box.setAttribute('aria-label','Ссылка для ручного копирования');item.append(box);box.focus();box.select();btn.textContent='Скопировать вручную'}
+    };item.append(btn);
+   }
+   return item;
+ }
+ function section(label,items,open=false,tip=''){
+   const part=make('details');part.open=open;part.append(make('summary',label+' · '+items.length));
+   if(tip)part.append(make('p',tip,'jc-caption'));
+   const ol=make('ol');ol.append(...items);part.append(ol);return part
+ }
+ function paint(data){
+   const keys=['published','awaiting','scheduled'];
+   if(!keys.every(k=>Array.isArray(data[k])&&data[k].every(a=>typeof a.title==='string'&&a.title.trim())))throw Error();
+   const pub=data.published.map(a=>({title:a.title,url:safe(a.url)}));
+   if(!pub.length||pub.some(a=>!a.url)||new Set(pub.map(a=>a.url)).size!==pub.length)throw Error();
+   const parts=[section('Опубликовано',pub.map(a=>row(a,true)),pub.length<=4||sec.hasAttribute('data-full'))];
+   if(data.scheduled.length){
+    const planned=data.scheduled.slice().sort((x,y)=>String(x.date).localeCompare(String(y.date))).map(a=>{
+      let li=make('li'),label=make('div',a.title,'jc-name');
+      if(/^\d{4}-\d\d-\d\d$/.test(a.date)){let w=make('time',a.date.split('-').reverse().join('.'));w.dateTime=a.date;label.prepend(w)}
+      li.append(label);return li});
+    parts.push(section('В плане',planned,false,'Даты предварительные. Ссылки появятся после выхода статей.'));
+   }
+   if(data.awaiting.length){
+    const review=data.awaiting.map(a=>{
+     if(allowed.has(a.preview_url)){const addr=safe(a.preview_url,true);if(addr)return row({url:addr,title:a.title},false)}
+     const li=make('li');li.append(make('div',a.title,'jc-name'));return li;
+    });
+    parts.push(section('На проверке',review,false,'Эти тексты ещё не опубликованы. Замечания можно передать в рабочем чате.'));
+   }
+   list.replaceChildren(...parts);const total=document.querySelector('[data-articles-count]');if(total)total.textContent=String(pub.length)
+ }
+ fetch(new URL('queue.json',blog),{cache:'no-store',credentials:'omit'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(paint).catch(()=>{notice.textContent='Не удалось загрузить очередь. Актуальный список публикаций можно открыть в блоге.'});
+})();</script><script>(()=>{
+const wrap=document.getElementById('ready-notes');
+if(!wrap)return;
+for(const item of wrap.querySelectorAll('.quickcase')){
+ const button=item.querySelector('.qcopy'),state=item.querySelector('.qstate');
+ const link=item.querySelector('.qarticle'),content=item.querySelector('.qcontent');
+ const article=new URL(link.href),root=new URL('../blog/',document.baseURI);
+ if(article.origin!==root.origin||!article.href.startsWith(root.href)||!/^[-a-z0-9_]+\/$/.test(article.pathname.slice(root.pathname.length))||article.search||article.hash)continue;
+ const text=item.querySelector('.qtext').textContent.trim()+'\n\n'+article.href;
+ button.hidden=false;
+ let timer;
+ button.addEventListener('click',async()=>{
+   clearTimeout(timer);
+   content.querySelector('textarea')?.remove();
+   try{
+    await navigator.clipboard.writeText(text);
+    state.textContent='Ответ и ссылка скопированы';
+    timer=setTimeout(()=>{state.textContent=''},2600);
+   }catch{
+    const box=document.createElement('textarea');
+    box.value=text;box.readOnly=true;
+    box.setAttribute('aria-label','Ответ и ссылка для ручного копирования');
+    content.append(box);box.focus();box.select();
+    state.textContent='Текст выделен. Скопируйте его вручную.';
+   }
+ });
+}
+})();</script></body></html>
