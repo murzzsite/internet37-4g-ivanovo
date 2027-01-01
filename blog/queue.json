@@ -1,6 +1,6 @@
 {
   "site": "https://internet-37.ru",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "awaiting": [
     {
       "slug": "ny2027-01",
@@ -67,14 +67,14 @@
       "preview_url": "https://internet-37.ru/blog/preview/8f025c2cdc35/ny2027-08/"
     }
   ],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "pochemu-propal-4g-internet-posle-montazha",
       "title": "Почему пропадает 4G-интернет после установки и что делать",
+      "url": "https://internet-37.ru/blog/pochemu-propal-4g-internet-posle-montazha/",
       "date": "2027-01-01"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "kak-podbirayut-antennu-modem-i-router",
       "title": "Комплект 4G для дома: как подбирают антенну, модем, роутер и SIM",
